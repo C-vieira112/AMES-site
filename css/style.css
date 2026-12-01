@@ -34,7 +34,7 @@ main {
 .secao3,
 .secao4,
 .imgsecao2,
-.imgsecao4 {
+.imgsecao4{
     padding: 0 clamp(16px, 4vw, 40px);
     overflow-x: auto;
     scroll-snap-type: x mandatory;
@@ -57,8 +57,8 @@ main {
     flex-wrap: wrap;
     justify-content: space-between;
     gap: 10px 100px;
-   
-    
+
+
 }
 
 #tituloi {
@@ -482,6 +482,87 @@ footer {
 }
 
 
+/* ========== ATIVIDADES ========== */
+/* ========== ATIVIDADES ========== */
+/* ========== ATIVIDADES ========== */
+/* ========== ATIVIDADES ========== */
+/* ========== ATIVIDADES ========== */
+/* ========== ATIVIDADES ========== */
+/* ========== ATIVIDADES ========== */
+/* ========== ATIVIDADES ========== */
+/* ========== ATIVIDADES ========== */
+/* ========== ATIVIDADES ========== */
+/* ========== ATIVIDADES ========== */
+/* ========== ATIVIDADES ========== */
+/* ========== ATIVIDADES ========== */
+/* ========== ATIVIDADES ========== */
+/* ========== ATIVIDADES ========== */
+
+.img1atividades,
+.titulatividades {
+    padding: 0 clamp(16px, 4%, 40px);
+    
+}
+
+.titulatividades {
+    font-size: clamp(28px, 2.4vw, 42px);
+    background-color: gray;
+}
+.titulatividades h1 {
+    justify-content: center;
+    
+}
+
+.img1atividades img {
+    width: 100%;
+    height: auto;
+}
+
+
+.secao1atividades h2,
+.secao2atividades h2,
+.secao3atividades h2 {
+    padding: 0 clamp(16px, 4%, 40px);
+}
+
+
+
+
+.imagens1atividades,
+.imagens2atividades,
+.imagens3atividades {
+    display: flex;
+    gap: clamp(16px, 2vw, 30px);
+    padding: 0 clamp(16px, 4%, 40px);
+    margin-top: 30px;
+    background-color: gainsboro;
+}
+
+
+.img2atividades,
+.img3atividades,
+.img4atividades {
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+.imagens1atividades img {
+    width: 100%;
+    height: auto;
+}
+
+
+.imagens2atividades img,
+.imagens3atividades img {
+    flex: 1 1 0;
+    min-width: 0;
+    width: 100%;
+    height: auto;
+}
+
+
+
+
 
 
 
@@ -516,7 +597,7 @@ footer {
 
 
 
-     .cabecario1 {
+    .cabecario1 {
         column-gap: 0;
         justify-content: space-between;
     }
@@ -525,7 +606,10 @@ footer {
 
         white-space: nowrap;
     }
-    .cabecario1 a { font-size: 3.6vw;}
+
+    .cabecario1 a {
+        font-size: 3.6vw;
+    }
 
     .img1 {
         max-width: 450px;
@@ -622,13 +706,17 @@ footer {
 
 @media (max-width: 480px) {
     .cabecario1 nav {
-        flex: auto;   /* só aqui o nav preenche a linha de baixo */
+        flex: auto;
+        /* só aqui o nav preenche a linha de baixo */
         gap: 10px 30px;
-        
+
     }
-        .LogoAmesNova {
-        flex-basis: 100%;   /* a logo ocupa a linha toda, o nav vai pra baixo */
+
+    .LogoAmesNova {
+        flex-basis: 100%;
+        /* a logo ocupa a linha toda, o nav vai pra baixo */
     }
+
     .cabecario1 a {
         font-size: 15px;
     }
