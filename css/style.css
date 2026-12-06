@@ -7,11 +7,18 @@
 
 body {
     margin: 0;
+    
+    font-family: 'Lato', sans-serif;
+
 }
 
 img {
     display: block;
     max-width: 100%;
+}
+
+h1 {
+    font-size: clamp(29px, 4.8vw, 60px);
 }
 
 /* clamp(mínimo, ideal, máximo): o texto cresce com a tela, mas respeita os limites */
@@ -20,6 +27,15 @@ h2 {
     margin: 0;
 
 }
+
+
+h3 {
+    font-size: clamp(18px, 2.4vw, 30px);
+}
+
+
+
+
 
 /* espaço entre seções (substitui os <br>) */
 main {
@@ -34,7 +50,7 @@ main {
 .secao3,
 .secao4,
 .imgsecao2,
-.imgsecao4{
+.imgsecao4 {
     padding: 0 clamp(16px, 4vw, 40px);
     overflow-x: auto;
     scroll-snap-type: x mandatory;
@@ -321,15 +337,19 @@ footer {
 /* =========== O AMES ============= */
 
 .img1ames {
-
+display: flex;
+    justify-content: center;
+    align-items: center;
     padding: 0 clamp(16px, 4vw, 40px);
     background-color: gray;
 
 }
 
 .img1ames img {
-    width: 100%;
-    height: auto;
+    width: auto;
+    height: 80vh;
+    max-width: 100%;
+    object-fit: contain;
 }
 
 .tituloames {
@@ -498,25 +518,42 @@ footer {
 /* ========== ATIVIDADES ========== */
 /* ========== ATIVIDADES ========== */
 
-.img1atividades,
+.img1atividades {
+    
+display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 clamp(16px, 4vw, 40px);
+    background-color: gray;
+
+}
+
+.img1atividades img {
+    width: auto;
+    height: 80vh;
+    max-width: 100%;
+    object-fit: contain;
+
+}
+
+
+
 .titulatividades {
     padding: 0 clamp(16px, 4%, 40px);
-    
+
 }
 
 .titulatividades {
     font-size: clamp(28px, 2.4vw, 42px);
     background-color: gray;
 }
+
 .titulatividades h1 {
     justify-content: center;
-    
+
 }
 
-.img1atividades img {
-    width: 100%;
-    height: auto;
-}
+
 
 
 .secao1atividades h2,
@@ -564,6 +601,96 @@ footer {
 
 
 
+/* ========== CONTATO ========== */
+/* ========== CONTATO ========== */
+/* ========== CONTATO ========== */
+/* ========== CONTATO ========== */
+/* ========== CONTATO ========== */
+/* ========== CONTATO ========== */
+/* ========== CONTATO ========== */
+/* ========== CONTATO ========== */
+/* ========== CONTATO ========== */
+/* ========== CONTATO ========== */
+/* ========== CONTATO ========== */
+/* ========== CONTATO ========== */
+/* ========== CONTATO ========== */
+
+.contato main {
+     display: flex;
+    flex-direction: row;
+    gap: clamp(30px, 6vw, 60px);
+}
+
+
+.textoscontato {
+   
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+}
+
+
+
+.secao1contato {
+    margin-left: 40px;
+
+}
+
+.secao1contato p {
+
+    font-size: clamp(17px, 1.5vw, 22px)
+}
+
+
+.secao2contato {
+    margin-left: 40px;
+
+}
+
+.secao2contato p {
+
+    font-size: clamp(17px, 1.5vw, 22px)
+}
+
+
+.secao3contato {
+    margin-left: 40px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.secao3contato a {
+    color: brown;
+    font-size: clamp(17px, 1.5vw, 22px)
+}
+
+
+
+.mapaames {
+    border: 0;
+    border-radius: 24px;
+    
+    
+    width: 100%;
+    height: clamp(350px, 33vw, 550px);
+
+}
+
+
+.mapa {
+    display: flex;
+     flex: 1;
+    flex-direction: column;
+    margin-right: 40px;
+}
+.mapa p{
+    margin-left: 40px;
+}
+.mapa h3{
+    margin-left: 40px;
+}
 
 
 
