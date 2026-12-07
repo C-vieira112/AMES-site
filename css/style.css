@@ -36,7 +36,9 @@ h3 {
 }
 
 
-
+.cabecario1 nav a {
+    color: #FFD1D3;
+}
 
 
 /* espaço entre seções (substitui os <br>) */
@@ -100,7 +102,7 @@ main {
 
 /* ========== SEÇÃO 1 ========== */
 .secao1 {
-    background-color: lightgray;
+
     display: flex;
     flex-wrap: wrap;
     align-items: center;
@@ -110,7 +112,7 @@ main {
 
 .conteudoindex {
     flex: 1 1 350px;
-    background-color: darkgray;
+
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -123,11 +125,11 @@ main {
 }
 
 .h2index {
-    color:#68280C;
+    color: #68280C;
 }
 
 .bagulho1 {
-    background-color: gray;
+
     height: 30px;
     width: min(300px, 100%);
 }
@@ -136,19 +138,25 @@ main {
 
     flex: 1 1 350px;
     max-width: clamp(300px, 32vw, 450px);
-    background-color: brown;
+    padding: 15px;
+    background-color: #FFD1D3;
+    /* troque por #EEC4F6 ou #91B35C, se preferir outra cor */
+    border-radius: 15px;
+    /* cantos da moldura */
 
 }
 
 .img1 img {
     width: 100%;
     height: auto;
+    border-radius: 8px;
+    /* cantos da foto */
 }
 
 /* ========== SEÇÕES 2 e 4 (título + VER TUDO) ========== */
 .secao2,
 .secao4 {
-    
+
     display: flex;
     flex-wrap: wrap;
     align-items: baseline;
@@ -157,8 +165,8 @@ main {
 }
 
 .secao2 {
-    background-color: lightgray;
-   
+    width: 100%;
+
 }
 
 .secao2 a {
@@ -166,7 +174,7 @@ main {
 }
 
 .secao4 {
-    background-color: lightgray;
+
     color: #68280C;
 }
 
@@ -180,16 +188,17 @@ main {
     flex-wrap: wrap;
     align-items: baseline;
     gap: 5px 15px;
+
+    flex: 1;
+    min-width: 0;
 }
 
-.h2oqprocura {
-    background-color: darkgray;
-}
+.h2oqprocura {}
 
 .poqprocura {
     margin: 0;
     font-size: clamp(14px, 2vw, 25px);
-    background-color: darkgray;
+
 }
 
 .linkoqprocura,
@@ -198,7 +207,7 @@ main {
 }
 
 .linkoqprocura {
-    background-color: darkgray;
+    white-space: nowrap;
 }
 
 /*  pq esse link tem classe e o da seção 4 n? pq nessa linha tem 3 elementos e eu precisava que 2 ficassem de um lado e só 1 do outro, entao, usei um container pra jogar pra direita somente 1 */
@@ -208,49 +217,61 @@ main {
 .imgsecao2,
 .imgsecao4 {
     display: flex;
-    gap: 20px;
-
+    gap: clamp(16px, 2vw, 30px)
 }
 
 .imgsecao2 {
-    background-color: gray;
+    margin-top: -20px;
+
 }
 
-.imgsecao4 {
-    background-color: gray;
-}
+.imgsecao4 {}
 
 /* PC: 1 pequena, 1 grande (o dobro), 1 pequena, como no wireframe */
 .img2,
+.img3,
 .img4,
 .img6,
+.img7,
 .img8 {
     flex: 1 1 0;
+}
+
+
+
+.img2,
+.img3,
+.img4,
+.img6,
+.img7,
+.img8 {
+    height: auto;
+    padding: 15px;
+    box-sizing: border-box;
+    border-radius: 15px;
+
+
+
+}
+
+
+
+.img2,
+.img6 {
+    background-color: #EEC4F6;
 }
 
 .img3,
 .img7 {
-    flex: 1 1 0;
+    background-color: #FFD1D3;
 }
 
-.img2,
-.img3,
 .img4,
-.img6,
-.img7,
 .img8 {
-    height: clamp(220px, 30vw, 400px);
-    scroll-snap-align: center;
+    background-color: #91B35C;
 }
 
-.img2,
-.img3,
-.img4,
-.img6,
-.img7,
-.img8 {
-    background-color: darkgray;
-}
+
 
 .img2 img,
 .img3 img,
@@ -261,13 +282,16 @@ main {
     width: 100%;
     height: 100%;
     object-fit: contain;
+    width: 100%;
+    display: block;
+    border-radius: 8px;
 }
 
 
 
 /* ========== SEÇÃO 3 ========== */
 .secao3 {
-    background-color: gray;
+
     display: flex;
     flex-wrap: wrap;
     align-items: center;
@@ -278,19 +302,24 @@ main {
 .img5 {
     flex: 1 1 300px;
     max-width: clamp(300px, 32vw, 450px);
-    background-color: darkgray;
+    padding: 15px;
+    background-color: #91B35C;
+    /* verde da paleta, pra variar do rosa do .img1 */
+    border-radius: 15px;
+    /* cantos da moldura */
 }
 
 .img5 img {
     width: 100%;
     height: auto;
+    border-radius: 8px;
 }
 
 
 .textsec3 {
     flex: 1 1 300px;
     color: #68280C;
-    background-color: lightgray;
+
     text-align: right;
     display: flex;
     flex-direction: column;
@@ -303,24 +332,50 @@ main {
 }
 
 .bagulho2 {
-    background-color: darkgray;
+
     height: 30px;
     width: min(300px, 100%);
 }
 
 /* ========== BOTÃO FIXO ========== */
-.fixed {
+/* .fixed {
 
     position: fixed;
     right: 1vw;
     bottom: 1vw;
     width: 6vw;
+} */
+
+.fixed {
+    position: fixed;
+    right: 1vw;
+    bottom: 1vw;
+    width: 6vw;
+    height: 6vw;
+    border-radius: 50%;
+    background-color: #EEC4F6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.fixed a {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.fixed img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+
 }
 
 /* ========== RODAPÉ ========== */
 .rodape {
     width: 100%;
-    height: 120px;
+    height: 60px;
     background-color: #68280C;
     margin-top: 40px;
 }
@@ -354,33 +409,63 @@ main {
 /* =========== O AMES ============= */
 /* =========== O AMES ============= */
 
-.img1ames {
+/* .img1ames {
 display: flex;
     justify-content: center;
     align-items: center;
     padding: 0 clamp(16px, 4vw, 40px);
-    background-color: gray;
-
-}
-
-.img1ames img {
-    width: auto;
     height: 80vh;
     max-width: 100%;
+
+
+}
+ */
+
+.img1ames {
+    align-self: center;
+    /* o main é flex em coluna: centraliza a moldura */
+    width: fit-content;
+    /* a moldura tem o tamanho da imagem */
+    max-width: calc(100% - 2 * clamp(16px, 4vw, 40px));
+    padding: 15px;
+    background-color: #EEC4F6;
+    border-radius: 15px;
+    /* cantos da moldura */
+}
+
+/* .img1ames img {
+    width: auto;
+    height: 100%;
     object-fit: contain;
+     padding: 15px;
+    background-color: #FFD1D3;
+    border-radius: 15px;
+       
+}
+ */
+
+.img1ames img {
+    height: calc(80vh - 30px);
+    /* os 30px são o espaço de cima e de baixo, pra moldura somar 80vh */
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
+    border-radius: 8px;
+    /* cantos da foto */
 }
 
 .tituloames {
     color: #68280C;
-    background-color: gray;
+
     text-align: center;
     margin: 0;
- font-size: clamp(29px, 4.8vw, 60px);
+    font-size: clamp(29px, 4.8vw, 60px);
 }
 
-.tituloames h1 {
+.tituloames h1,
+.titulatividades h1 {
     margin: 0;
-   font-size: clamp(29px, 4.8vw, 60px);
+    font-size: clamp(29px, 4.8vw, 60px);
 }
 
 .secao1ames h2,
@@ -391,7 +476,7 @@ display: flex;
 
 .secao1ames {
     color: #68280C;
-    background-color: lightgray;
+
     padding: 0 clamp(16px, 4vw, 40px);
     display: flex;
     flex-wrap: wrap;
@@ -402,7 +487,7 @@ display: flex;
 }
 
 .textoqmsomos {
-    background-color: darkgrey;
+
     flex: 1 1 0;
 }
 
@@ -411,17 +496,17 @@ display: flex;
 .img2ames {
     flex: 1 1 300px;
     max-width: clamp(300px, 30vw, 450px);
-    
+
 
     padding: 15px;
-    background-color: #91B35C;
+    background-color: #FFD1D3;
     border-radius: 15px;
 
 }
 
 .img2ames img {
     padding: 0;
-
+    border-radius: 8px;
 }
 
 .secao2ames {
@@ -435,15 +520,66 @@ display: flex;
 .imagens1ames {
     align-items: center;
     justify-content: space-around;
-    background-color: gainsboro;
+
     display: flex;
     margin-top: 30px;
+
+
+}
+
+
+/* .img3ames img, .img4ames img, .img5ames img, .img6ames img, .img7ames img, .img8ames img{
+    height: auto;
+    padding: 15px;
+    box-sizing: border-box;
+    border-radius: 15px;
+
+     
+}
+
+.img3ames img, .img6ames img {
+    background-color: #EEC4F6;
+}
+.img4ames img, .img7ames img {
+background-color: #FFD1D3;
+}
+.img5ames img, .img8ames img {
+background-color: #91B35C;
+} */
+
+.moldura {
+    padding: 15px;
+    border-radius: 15px;
+    /* cantos da moldura */
+}
+
+.moldura img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    /* cantos da foto */
+}
+
+.img3ames .moldura,
+.img6ames .moldura {
+    background-color: #EEC4F6;
+}
+
+.img4ames .moldura,
+.img7ames .moldura {
+    background-color: #FFD1D3;
+}
+
+.img5ames .moldura,
+.img8ames .moldura {
+    background-color: #91B35C;
 }
 
 .img3ames {
     flex: 1 1 0;
     max-width: clamp(300px, 30vw, 450px);
     margin-left: 30px;
+
 }
 
 .img3ames h3 {
@@ -482,7 +618,7 @@ display: flex;
 .imagens2ames {
     align-items: center;
     justify-content: space-around;
-    background-color: gainsboro;
+
     display: flex;
     margin-top: 30px;
 }
@@ -550,35 +686,66 @@ display: flex;
 /* ========== ATIVIDADES ========== */
 /* ========== ATIVIDADES ========== */
 
-.img1atividades {
+/* .img1atividades {
     
 display: flex;
     justify-content: center;
     align-items: center;
     padding: 0 clamp(16px, 4vw, 40px);
-    background-color: gray;
+      height: 80vh;
+    max-width: 100%;
 
+    
+} */
+
+.img1atividades {
+    align-self: center;
+    /* o main é flex em coluna: centraliza a moldura */
+    width: fit-content;
+    /* a moldura tem o tamanho da imagem */
+    max-width: calc(100% - 2 * clamp(16px, 4vw, 40px));
+    padding: 15px;
+    background-color: #EEC4F6;
+    border-radius: 15px;
+    /* cantos da moldura */
 }
 
-.img1atividades img {
+/* .img1atividades img {
     width: auto;
     height: 80vh;
     max-width: 100%;
     object-fit: contain;
-
+   padding: 15px;
+    background-color: #FFD1D3;
+    border-radius: 15px;
+    
+}
+ */
+.img1atividades img {
+    height: calc(80vh - 30px);
+    /* os 30px são o padding de cima e de baixo, pra moldura somar 80vh */
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
+    border-radius: 8px;
+    /* cantos da foto, igual aos cards */
 }
 
 
 
+
+
 .titulatividades {
-    padding: 0 clamp(16px, 4%, 40px);
     color: #68280C;
 
+    text-align: center;
+    margin: 0;
+    font-size: clamp(29px, 4.8vw, 60px);
 }
 
 .titulatividades {
     font-size: clamp(28px, 2.4vw, 42px);
-    background-color: gray;
+
 }
 
 .titulatividades h1 {
@@ -587,13 +754,15 @@ display: flex;
 }
 
 
-.secao1atividades{
+.secao1atividades {
     color: #68280C;
 }
-.secao2atividades{
+
+.secao2atividades {
     color: #68280C;
 }
-.secao3atividades{
+
+.secao3atividades {
     color: #68280C;
 }
 
@@ -610,23 +779,61 @@ display: flex;
 .imagens2atividades,
 .imagens3atividades {
     display: flex;
-    gap: clamp(16px, 2vw, 30px);
+    gap: 20px;
     padding: 0 clamp(16px, 4%, 40px);
     margin-top: 30px;
-    background-color: gainsboro;
+
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: clamp(16px, 4%, 40px);
 }
 
 
 .img2atividades,
 .img3atividades,
-.img4atividades {
+.img4atividades,
+.img5atividades,
+.img6atividades,
+.img7atividades,
+.img8atividades,
+.img9atividades,
+.img10atividades {
     flex: 1 1 0;
     min-width: 0;
+    padding: 15px;
+    border-radius: 15px;
+    box-sizing: border-box;
+
+    flex: 0 0 75%;
+    scroll-snap-align: start;
 }
 
-.imagens1atividades img {
+.img2atividades,
+.img5atividades,
+.img8atividades {
+    background-color: #EEC4F6;
+}
+
+.img3atividades,
+.img6atividades,
+.img9atividades {
+    background-color: #FFD1D3;
+}
+
+.img4atividades,
+.img7atividades,
+.img10atividades {
+    background-color: #91B35C;
+}
+
+
+.imagens1atividades img,
+.imagens2atividades img,
+.imagens3atividades img {
+    display: block;
     width: 100%;
     height: auto;
+    border-radius: 8px;
 }
 
 
@@ -657,14 +864,14 @@ display: flex;
 /* ========== CONTATO ========== */
 
 .contato main {
-     display: flex;
+    display: flex;
     flex-direction: row;
     gap: clamp(30px, 6vw, 60px);
 }
 
 
 .textoscontato {
-   
+    color: #68280C;
     display: flex;
     flex: 1;
     flex-direction: column;
@@ -703,7 +910,7 @@ display: flex;
 }
 
 .secao3contato a {
-    color: brown;
+    color: #91B35C;
     font-size: clamp(17px, 1.5vw, 22px)
 }
 
@@ -712,8 +919,8 @@ display: flex;
 .mapaames {
     border: 0;
     border-radius: 24px;
-    
-    
+
+
     width: 100%;
     height: clamp(350px, 33vw, 550px);
 
@@ -722,15 +929,16 @@ display: flex;
 
 .mapa {
     display: flex;
-     flex: 1;
+    flex: 1;
     flex-direction: column;
     margin-right: 40px;
+
 }
-.mapa p{
+
+.mapa p,
+.mapa h3 {
     margin-left: 40px;
-}
-.mapa h3{
-    margin-left: 40px;
+    color: #68280C;
 }
 
 
@@ -813,7 +1021,8 @@ display: flex;
     .fixed {
         right: clamp(8px, 1vw, 16px);
         bottom: clamp(8px, 1vw, 16px);
-        width: clamp(48px, 6vw, 80px);
+        width: clamp(56px, 6vw, 80px);
+        height: clamp(56px, 6vw, 80px);
     }
 
 
@@ -821,7 +1030,7 @@ display: flex;
 
     .tituloames {
         padding: 0 clamp(16px, 4%, 40px);
-      
+
     }
 
 
@@ -873,13 +1082,47 @@ display: flex;
     }
 
     .img1atividades img {
-    height: auto;
-    width: 100%;
-}
+        height: auto;
+        width: 100%;
+
+    }
+
     .img1ames img {
-    height: auto;
-    width: 100%;
-}
+        height: auto;
+        width: 100%;
+    }
+
+    .rodape {
+        height: 36px;
+    }
+
+     /* ===== CONTATO ===== */
+    .contato main {
+        flex-direction: column;          /* o mapa desce pra baixo dos textos */
+    }
+
+    .textoscontato,
+    .mapa {
+        flex: none;
+        padding: 0 clamp(16px, 4vw, 40px);   /* o espaço lateral vem só daqui */
+        margin-right: 0;
+    }
+
+    .secao1contato,
+    .secao2contato,
+    .secao3contato,
+    .mapa h3,
+    .mapa p {
+        margin-left: 0;                  /* tira os 40px soltos do PC */
+    }
+
+    .secao3contato > div {
+        min-width: 0;                    /* deixa a coluna encolher abaixo do texto */
+    }
+
+    .secao3contato a {
+        overflow-wrap: anywhere;         /* o link longo quebra em vez de vazar pra direita */
+    }
 }
 
 @media (max-width: 480px) {
@@ -899,12 +1142,17 @@ display: flex;
         font-size: 15px;
     }
 
+    .img1atividades {
+        width: calc(100% - 2 * clamp(16px, 4vw, 40px));
+    }
+
     .img1atividades img {
-    height: auto;
-    width: 100%;
-}
+        height: auto;
+        width: 100%;
+    }
+
     .img1ames img {
-    height: auto;
-    width: 100%;
-}
+        height: auto;
+        width: 100%;
+    }
 }
