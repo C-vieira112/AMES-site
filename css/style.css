@@ -131,11 +131,7 @@ main {
     color: #68280C;
 }
 
-.bagulho1 {
 
-    height: 30px;
-    width: min(300px, 100%);
-}
 
 .img1 {
 
@@ -293,13 +289,20 @@ main {
 
 
 /* ========== SEÇÃO 3 ========== */
-.secao3 {
+/* .secao3 {
 
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
     gap: 30px;
+} */
+
+.secao3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
 }
 
 .img5 {
@@ -310,6 +313,7 @@ main {
     /* verde da paleta, pra variar do rosa do .img1 */
     border-radius: 15px;
     /* cantos da moldura */
+    justify-self: center;
 }
 
 .img5 img {
@@ -334,11 +338,6 @@ main {
     margin: 0;
 }
 
-.bagulho2 {
-
-    height: 30px;
-    width: min(300px, 100%);
-}
 
 /* ========== BOTÃO FIXO ========== */
 /* .fixed {
@@ -998,6 +997,10 @@ display: flex;
 
 @media (max-width: 768px) {
 
+    main {
+    gap: 40px;
+}
+
     #tituloi {
         flex-basis: 100%;
     }
@@ -1028,7 +1031,24 @@ display: flex;
         align-items: flex-start;
     }
 
-    .img5 {
+.secao3 {
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.textsec3 {
+    grid-row: 1;
+    text-align: left;
+    align-items: flex-start;
+}
+
+.img5 {
+    grid-row: 2;
+    width: 100%;
+    max-width: 450px;
+    justify-self: center;
+}
+    /*  .img5 {
         flex: 1 1 100%;
 
         max-width: 450px;
@@ -1041,7 +1061,8 @@ display: flex;
 
     .img5 img {
         height: auto;
-    }
+    } */
+
 
 
     .imgsecao2>div,
