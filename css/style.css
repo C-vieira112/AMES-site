@@ -564,7 +564,8 @@ background-color: #91B35C;
 }
 
 .img3ames .moldura,
-.img6ames .moldura {
+.img6ames .moldura,
+.img9ames .moldura {
     background-color: #EEC4F6;
 }
 
@@ -618,12 +619,20 @@ background-color: #91B35C;
 
 }
 
-.imagens2ames {
-    align-items: center;
-    justify-content: space-around;
+.nome-celular {
+    display: none;
+}
 
-    display: flex;
+/* fazer os nomes mudarem entre telas */
+
+
+.imagens2ames {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    justify-items: center;
+    gap: 30px;
     margin-top: 30px;
+    padding: 0 clamp(16px, 4vw, 40px);
 }
 
 .secao3ames {
@@ -634,7 +643,7 @@ background-color: #91B35C;
     padding: 0 clamp(16px, 4vw, 40px);
 }
 
-.img6ames {
+/* .img6ames {
     flex: 1 1 0;
     max-width: clamp(300px, 30vw, 450px);
     margin-left: 30px;
@@ -670,8 +679,25 @@ background-color: #91B35C;
     font-size: 30px;
     margin-top: 10px;
     margin-bottom: 0px;
+} */
+
+.img6ames,
+.img7ames,
+.img8ames,
+.img9ames {
+    width: 100%;
+    max-width: 450px;
+    margin: 0;
 }
 
+.img6ames h3,
+.img7ames h3,
+.img8ames h3,
+.img9ames h3 {
+    font-size: 30px;
+    margin-top: 10px;
+    margin-bottom: 0;
+}
 
 /* ========== ATIVIDADES ========== */
 /* ========== ATIVIDADES ========== */
@@ -806,8 +832,6 @@ display: flex;
     padding: 15px;
     border-radius: 15px;
     box-sizing: border-box;
-
-    flex: 0 0 75%;
     scroll-snap-align: start;
 }
 
@@ -1047,11 +1071,18 @@ display: flex;
         margin-inline: auto;
     }
 
+    .nome-pc {
+        display: none;
+    }
+
+    .nome-celular {
+        display: inline;
+    }
 
     .imagens1ames,
     .imagens2ames {
         justify-content: flex-start;
-
+        display: flex;
         align-items: flex-start;
 
         gap: 16px;
@@ -1098,6 +1129,23 @@ display: flex;
     .rodape {
         height: 36px;
     }
+
+    /*============== ATIVIDADES ================ */
+
+    .img2atividades,
+    .img3atividades,
+    .img4atividades,
+    .img5atividades,
+    .img6atividades,
+    .img7atividades,
+    .img8atividades,
+    .img9atividades,
+    .img10atividades {
+        flex: 0 0 75%;
+    }
+
+
+
 
     /* ===== CONTATO ===== */
     .contato main {
